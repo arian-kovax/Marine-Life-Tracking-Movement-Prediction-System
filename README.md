@@ -4,7 +4,6 @@ An interactive Streamlit application for exploring historical whale movement dat
 
 The project combines geospatial analytics, machine learning, time-series forecasting, computer vision, and sensor-data simulation in one dashboard.
 
-> **Project status:** Research / portfolio prototype. Forecasts, simulated sensor readings, and collision-risk scores are exploratory outputs. They are not validated scientific predictions or a replacement for operational maritime safety systems.
 
 ## Overview
 
